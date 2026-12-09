@@ -9,6 +9,7 @@ public class Trikotnik {
 
     public static void main(String[]args){
         StdDraw.setScale(-100,100);
+        StdDraw.enableDoubleBuffering();
 
         int[][] tocke = {{0,100}, {-100,-100}, {100,-100}};
 
@@ -25,7 +26,7 @@ public class Trikotnik {
         //StdDraw.setPenRadius(0.05);
         StdDraw.point(nakljX, nakljY);
 
-        for(int i = 0; i<10000; i++){
+        for(int i = 0; i<100000; i++){
             int a = rnd.nextInt(3);
 
             int x = (nakljX + tocke[a][0])/2;
@@ -34,6 +35,8 @@ public class Trikotnik {
             StdDraw.point(x,y);
             nakljX = x;
             nakljY = y;
+
+            StdDraw.show();
         }
     }
 
