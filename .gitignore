@@ -109,3 +109,6 @@ SecondYear/ComputerVision/yolo_env/
 # API keys / scratch
 **/models.json
 ThirdYear/Robotics/RRZ_vaja2_material/x.png
+# Build output / media
+obj/
+*.mp4

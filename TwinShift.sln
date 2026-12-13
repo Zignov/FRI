@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ThirdYear", "ThirdYear", "{BAA383F4-F2A8-0547-B952-A559A3020727}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Game", "Game", "{A03A6A9B-1843-AB24-783D-6AD2B24CEE08}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TwinShift", "TwinShift", "{26E4DCB5-4B3C-A461-D493-8F9CF920F34C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TwinShift.Core", "ThirdYear\Game\TwinShift\TwinShift.Core\TwinShift.Core.csproj", "{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Debug|x64.Build.0 = Debug|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Debug|x86.Build.0 = Debug|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Release|x64.ActiveCfg = Release|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Release|x64.Build.0 = Release|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Release|x86.ActiveCfg = Release|Any CPU
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A03A6A9B-1843-AB24-783D-6AD2B24CEE08} = {BAA383F4-F2A8-0547-B952-A559A3020727}
+		{26E4DCB5-4B3C-A461-D493-8F9CF920F34C} = {A03A6A9B-1843-AB24-783D-6AD2B24CEE08}
+		{68DBFF30-12D3-4F4B-94B8-49CD6E5C23C8} = {26E4DCB5-4B3C-A461-D493-8F9CF920F34C}
+	EndGlobalSection
+EndGlobal

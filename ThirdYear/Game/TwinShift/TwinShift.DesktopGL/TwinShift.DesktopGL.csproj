@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <TieredCompilation>false</TieredCompilation>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>../TwinShift.Core/Content/Icon.ico</ApplicationIcon>
+    <AssemblyName>TwinShift</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <MonoGameContentReference Include="..\TwinShift.Core\Content\TwinShift.mgcb" Condition="'$(OS)' != 'Windows_NT'">
+      <Link>Content\TwinShift.mgcb</Link>
+    </MonoGameContentReference>
+    <MonoGameContentReference Include="$(TEMP)\TwinShift-MGCB-DesktopGL\TwinShift.mgcb" Condition="'$(OS)' == 'Windows_NT'">
+      <ContentFolder>Content</ContentFolder>
+    </MonoGameContentReference>
+  </ItemGroup>
+  <!-- MGCB's native texture importer cannot read paths containing non-ASCII characters on Windows. -->
+  <Target Name="StageContentForMGCB" BeforeTargets="CollectContentReferences" Condition="'$(OS)' == 'Windows_NT'">
+    <ItemGroup>
+      <_MGCBSource Include="..\TwinShift.Core\Content\**\*" Exclude="..\TwinShift.Core\Content\bin\**;..\TwinShift.Core\Content\obj\**" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_MGCBSource)" DestinationFiles="@(_MGCBSource->'$(TEMP)\TwinShift-MGCB-DesktopGL\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+  </Target>
+  <ItemGroup>
+    <ProjectReference Include="..\TwinShift.Core\TwinShift.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.*" />
+    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.*" />
+  </ItemGroup>
+</Project>
